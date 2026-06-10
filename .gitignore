@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local app data
+data/
+
+# Evaluation outputs
+eval/generated_test_cases.json
+eval/trag_evaluation_results.csv
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
